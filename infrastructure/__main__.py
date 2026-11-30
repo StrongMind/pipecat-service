@@ -20,7 +20,7 @@ container = ContainerComponent(
     container_image=ecr_image,
     container_port=8080,
     env_vars={"ENVIRONMENT": stack, "REGION": region},
-    desired_count=2,  # Number of tasks to run
+    desired_count=0,
     autoscale_threshold=5,  # Response time threshold for autoscaling
     need_load_balancer=True,
 )
